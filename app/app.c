@@ -140,7 +140,7 @@ static int slot_load(uint32_t i)
 void app_init(void)
 {
     eng_note_out = note_out;
-    preset_load(&pj, 0, 0);
+    preset_load(&pj, 0, 0);                     /* prima accensione: il preset vuoto */
     if (plat_store_load(OBJ_SETTINGS, &set, sizeof set) != (int)sizeof set || set.magic != SET_MAGIC || set.slot >= N_SLOTS) {
         set.magic = SET_MAGIC; set.slot = 0; set.used = 0;
     }

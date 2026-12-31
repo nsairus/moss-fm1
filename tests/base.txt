@@ -1,6 +1,8 @@
 # UNDERSTORY in fm1-base's simulator
 wait 600
 shot avvio.png
+turn PRESET 1
+wait 200
 tap PLAY
 wait 2000
 wav suona.wav
